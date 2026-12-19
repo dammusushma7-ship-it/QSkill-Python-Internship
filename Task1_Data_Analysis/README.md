@@ -122,8 +122,7 @@ It also generates and saves the following graph images:
 - `heatmap.png`
 
 These images can be viewed separately to understand the results of the analysis.
-
- ##10. Learning Experience
+## 10. Learning Experience
 
 While developing this project, I gained practical experience in:
 
@@ -134,7 +133,7 @@ While developing this project, I gained practical experience in:
 - Creating visualizations using Matplotlib and Seaborn.
 - Organizing project files and executing Python programs.
 
- ##11. Conclusion
+## 11. Conclusion
 
 Through this project, I gained a better understanding of how Python can be used for basic data analysis. I learned how to work with student datasets, perform calculations, check data quality, and present information through graphs.
 
