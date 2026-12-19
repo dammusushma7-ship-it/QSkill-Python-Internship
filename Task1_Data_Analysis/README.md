@@ -110,7 +110,7 @@ Follow these steps to execute the program:
 5. Press **F5** to execute the program.
 6. View the analysis results and generated graphs.
 
- 9. Output Files
+ 9. Output Files:
 
 After successful execution, the program displays the student details and analysis results.
 
